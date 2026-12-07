@@ -11,7 +11,7 @@
     <style>
         body {
             font-family: 'Prompt', sans-serif;
-            background: linear-gradient(135deg, #FCC0EA 0%, #FFE7AA 50%, #BDE6E8 100%);
+            background: linear-gradient(135deg, #E3AEC2 0%, #DBE9EA 50%, #CCD28C 100%);
             min-height: 100vh;
             color: #4F3F3E;
         }
@@ -52,7 +52,7 @@
             background: rgba(255, 255, 255, 0.88);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
-            border: 1px solid rgba(252, 192, 234, 0.7);
+            border: 1px solid rgba(227, 174, 194, 0.7);
             box-shadow: 0 20px 50px -10px rgba(79, 63, 62, 0.14), 
                         inset 0 2px 10px rgba(255, 255, 255, 0.85);
         }
@@ -77,11 +77,11 @@
             theme: {
                 extend: {
                     colors: {
-                        themePink: '#FCC0EA',
-                        themeYellow: '#FFE7AA',
-                        themeGreen: '#BDE6E8',
-                        themeSky: '#BDE6E8',
-                        themeBlue: '#BDE6E8',
+                        themePink: '#E3AEC2',
+                        themeYellow: '#CCD28C',
+                        themeGreen: '#CCD28C',
+                        themeSky: '#DBE9EA',
+                        themeBlue: '#DBE9EA',
                         brown: {
                             400: '#4F3F3E',
                             500: '#4F3F3E',
@@ -144,7 +144,7 @@
             <!-- รูปภาพ -->
             <div class="relative p-2 rounded-[36px] z-10">
                 <svg class="absolute inset-0 w-full h-full pointer-events-none" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="2" y="2" width="calc(100% - 4px)" height="calc(100% - 4px)" rx="34" fill="none" stroke="#FCC0EA" stroke-width="2.5" stroke-dasharray="12 12" stroke-linecap="round" class="animate-dash" />
+                    <rect x="2" y="2" width="calc(100% - 4px)" height="calc(100% - 4px)" rx="34" fill="none" stroke="#E3AEC2" stroke-width="2.5" stroke-dasharray="12 12" stroke-linecap="round" class="animate-dash" />
                 </svg>
                 <div class="rounded-[28px] overflow-hidden relative shadow-sm border-[4px] border-white">
                     <img src="บัญชีธนาคาร.jpeg" alt="บัญชี himawari" class="w-full h-auto object-cover">
@@ -161,14 +161,14 @@
                             เลขบัญชีตามนี้เลยค่า
                             <svg class="w-4 h-4 text-themePink anim-pulse" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
                         </span>
-                        <br>ชื่อบัญชี <span class="text-brown-600 font-bold bg-[#FCC0EA]/55 px-2.5 py-0.5 rounded-lg border border-[#FCC0EA] relative inline-block">
+                        <br>ชื่อบัญชี <span class="text-brown-600 font-bold bg-[#E3AEC2]/55 px-2.5 py-0.5 rounded-lg border border-[#E3AEC2] relative inline-block">
                             ณัฐฐินันท์
                             <svg class="absolute -top-2 -right-2.5 w-4 h-4 text-themePink anim-float-3" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
                         </span> เท่านั้นน้า!!
                     </p>
                     
-                    <!-- คำแนะนำ (สีเหลือง #FFE7AA) -->
-                    <div class="inline-flex items-center justify-center gap-1.5 text-[11px] text-brown-600 font-medium bg-[#FFE7AA] px-4 py-2.5 rounded-full border border-[#4F3F3E]/20 shadow-sm whitespace-nowrap">
+                    <!-- คำแนะนำ (สีเขียวมะกอกพาสเทล #CCD28C) -->
+                    <div class="inline-flex items-center justify-center gap-1.5 text-[11px] text-brown-600 font-medium bg-[#CCD28C] px-4 py-2.5 rounded-full border border-[#4F3F3E]/20 shadow-sm whitespace-nowrap">
                         <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-3.5 h-3.5 text-brown-500 shrink-0">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 4.875c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5A1.125 1.125 0 013.75 9.375v-4.5zM3.75 14.625c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5a1.125 1.125 0 01-1.125-1.125v-4.5zM13.5 4.875c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5A1.125 1.125 0 0113.5 9.375v-4.5z" />
                         </svg>
@@ -186,12 +186,12 @@
                     <div class="h-px bg-[#4F3F3E]/20 flex-1"></div>
                 </div>
 
-                <!-- โซนบัญชีธนาคาร + โน๊ตสลิป + เงื่อนไข (สลับสี #BDE6E8 -> #FCC0EA -> #FFE7AA -> #BDE6E8 -> #FCC0EA -> #FFE7AA ไม่ให้ซ้ำติดกัน) -->
+                <!-- โซนบัญชีธนาคาร + โน๊ตสลิป + เงื่อนไข (สลับสี #DBE9EA -> #E3AEC2 -> #CCD28C -> #DBE9EA -> #E3AEC2 -> #CCD28C ไม่ให้ซ้ำติดกัน) -->
                 <div class="space-y-4">
                     
-                    <!-- 1. บัตรกสิกรไทย (สีฟ้า #BDE6E8) -->
-                    <div class="virtual-card relative bg-[#BDE6E8] rounded-[24px] p-5 shadow-lg shadow-[#BDE6E8]/60 overflow-hidden cursor-pointer border border-white/80" onclick="copyText('1191045048', this, 'kbank', 'คัดลอกเลขบัญชีแล้ว')">
-                        <svg class="absolute -right-6 -bottom-6 w-32 h-32 text-white opacity-40 transform -rotate-12 pointer-events-none" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+                    <!-- 1. บัตรกสิกรไทย (สีฟ้าเทาพาสเทล #DBE9EA) -->
+                    <div class="virtual-card relative bg-[#DBE9EA] rounded-[24px] p-5 shadow-lg shadow-[#DBE9EA]/65 overflow-hidden cursor-pointer border border-white/80" onclick="copyText('1191045048', this, 'kbank', 'คัดลอกเลขบัญชีแล้ว')">
+                        <svg class="absolute -right-6 -bottom-6 w-32 h-32 text-white opacity-45 transform -rotate-12 pointer-events-none" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
                         
                         <div class="relative z-10 flex flex-col gap-4">
                             <div class="flex justify-between items-center">
@@ -210,8 +210,8 @@
                         </div>
                     </div>
 
-                    <!-- 2. บัตร TrueMoney (สีชมพู #FCC0EA) -->
-                    <div class="virtual-card relative bg-[#FCC0EA] rounded-[24px] p-5 shadow-lg shadow-[#FCC0EA]/55 overflow-hidden cursor-pointer border border-white/80" onclick="copyText('0927814740', this, 'true', 'คัดลอกเลขบัญชีแล้ว')">
+                    <!-- 2. บัตร TrueMoney (สีชมพูตุ่นพาสเทล #E3AEC2) -->
+                    <div class="virtual-card relative bg-[#E3AEC2] rounded-[24px] p-5 shadow-lg shadow-[#E3AEC2]/55 overflow-hidden cursor-pointer border border-white/80" onclick="copyText('0927814740', this, 'true', 'คัดลอกเลขบัญชีแล้ว')">
                         <svg class="absolute -left-6 -top-6 w-32 h-32 text-white opacity-40 transform rotate-12 pointer-events-none" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
 
                         <div class="relative z-10 flex flex-col gap-4">
@@ -231,8 +231,8 @@
                         </div>
                     </div>
 
-                    <!-- 3. กล่องคัดลอกข้อความโน๊ตสลิป (สีเหลือง #FFE7AA) -->
-                    <div class="relative bg-[#FFE7AA] rounded-[20px] p-3.5 border border-[#4F3F3E]/20 shadow-sm flex items-center justify-between gap-3 cursor-pointer hover:brightness-95 transition-all" onclick="copyText('ซื้อขายกับวาริ line @038mtsvk', this, 'note', 'คัดลอกข้อความโน๊ตสลิปแล้ว')">
+                    <!-- 3. กล่องคัดลอกข้อความโน๊ตสลิป (สีเขียวมะกอกพาสเทล #CCD28C) -->
+                    <div class="relative bg-[#CCD28C] rounded-[20px] p-3.5 border border-[#4F3F3E]/20 shadow-sm flex items-center justify-between gap-3 cursor-pointer hover:brightness-95 transition-all" onclick="copyText('ซื้อขายกับวาริ line @038mtsvk', this, 'note', 'คัดลอกข้อความโน๊ตสลิปแล้ว')">
                         <div class="flex items-center gap-2.5">
                             <div class="bg-white p-2 rounded-xl text-brown-600 flex-shrink-0 shadow-sm border border-[#4F3F3E]/15">
                                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4">
@@ -250,8 +250,8 @@
                         </button>
                     </div>
 
-                    <!-- 4. กล่องเตือน +2 บาท Wallet (สีฟ้า #BDE6E8) -->
-                    <div class="relative bg-[#BDE6E8]/75 rounded-[20px] p-3.5 border-2 border-dashed border-[#4F3F3E]/35 shadow-sm z-10 overflow-hidden transform transition-transform hover:scale-[1.02] mt-1">
+                    <!-- 4. กล่องเตือน +2 บาท Wallet (สีฟ้าเทาพาสเทล #DBE9EA) -->
+                    <div class="relative bg-[#DBE9EA]/80 rounded-[20px] p-3.5 border-2 border-dashed border-[#4F3F3E]/35 shadow-sm z-10 overflow-hidden transform transition-transform hover:scale-[1.02] mt-1">
                         <svg class="absolute -right-3 -bottom-3 w-14 h-14 text-white/75 transform -rotate-12 pointer-events-none" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
 
                         <div class="flex items-start gap-3 relative z-10">
@@ -270,8 +270,8 @@
                         </div>
                     </div>
 
-                    <!-- 5. กล่องเตือนโอนผิด (สีชมพู #FCC0EA) -->
-                    <div class="bg-[#FCC0EA]/50 border border-[#FCC0EA] rounded-2xl p-3 flex items-start gap-3 text-left shadow-sm">
+                    <!-- 5. กล่องเตือนโอนผิด (สีชมพูตุ่นพาสเทล #E3AEC2) -->
+                    <div class="bg-[#E3AEC2]/50 border border-[#E3AEC2] rounded-2xl p-3 flex items-start gap-3 text-left shadow-sm">
                         <div class="bg-white p-1.5 rounded-full shadow-sm text-brown-600 flex-shrink-0">
                             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-4 h-4">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
@@ -286,8 +286,8 @@
                         </div>
                     </div>
 
-                    <!-- 6. กล่องเตือนแปะสลิป (สีเหลือง #FFE7AA) -->
-                    <div class="bg-[#FFE7AA]/90 border border-[#4F3F3E]/20 rounded-2xl p-3 flex items-start gap-3 text-left shadow-sm">
+                    <!-- 6. กล่องเตือนแปะสลิป (สีเขียวมะกอกพาสเทล #CCD28C) -->
+                    <div class="bg-[#CCD28C]/85 border border-[#4F3F3E]/20 rounded-2xl p-3 flex items-start gap-3 text-left shadow-sm">
                         <div class="bg-white p-1.5 rounded-full shadow-sm text-brown-600 flex-shrink-0">
                             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-4 h-4">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 001.5-1.5V6a1.5 1.5 0 00-1.5-1.5H3.75A1.5 1.5 0 002.25 6v12a1.5 1.5 0 001.5 1.5zm10.5-11.25h.008v.008h-.008V8.25zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z" />
@@ -306,15 +306,15 @@
             </div>
         </div>
 
-        <!-- Footer Note (สลับสี ชมพู #FCC0EA -> ฟ้า #BDE6E8 -> เหลือง #FFE7AA) -->
+        <!-- Footer Note (สลับสี #E3AEC2 -> #DBE9EA -> #CCD28C) -->
         <div class="text-center flex flex-wrap items-center justify-center gap-2 text-[12px] text-brown-600 pt-1 relative z-10">
-            <a href="https://www.instagram.com/himawari.3play?evlk=MXBtdzhqdnpseDZsdA%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 font-semibold text-brown-600 bg-[#FCC0EA]/80 px-4 py-2 rounded-full border border-white/80 shadow-sm hover:bg-[#FCC0EA] transition-colors">
+            <a href="https://www.instagram.com/himawari.3play?evlk=MXBtdzhqdnpseDZsdA%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 font-semibold text-brown-600 bg-[#E3AEC2]/85 px-4 py-2 rounded-full border border-white/80 shadow-sm hover:bg-[#E3AEC2] transition-colors">
                 Instagram
             </a>
-            <a href="https://lin.ee/oRcptbX" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 font-semibold text-brown-600 bg-[#BDE6E8]/85 px-4 py-2 rounded-full border border-white/80 shadow-sm hover:bg-[#BDE6E8] transition-colors">
+            <a href="https://lin.ee/oRcptbX" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 font-semibold text-brown-600 bg-[#DBE9EA]/90 px-4 py-2 rounded-full border border-white/80 shadow-sm hover:bg-[#DBE9EA] transition-colors">
                 Line
             </a>
-            <a href="https://www.facebook.com/share/1CS4CVFFp2/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 font-semibold text-brown-600 bg-[#FFE7AA] px-4 py-2 rounded-full border border-[#4F3F3E]/20 shadow-sm hover:brightness-95 transition-all">
+            <a href="https://www.facebook.com/share/1CS4CVFFp2/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 font-semibold text-brown-600 bg-[#CCD28C] px-4 py-2 rounded-full border border-[#4F3F3E]/20 shadow-sm hover:brightness-95 transition-all">
                 Facebook
             </a>
         </div>
@@ -350,7 +350,7 @@
                 `;
                 
                 if (type === 'note') {
-                    buttonElement.classList.replace('bg-white', 'bg-[#FFE7AA]');
+                    buttonElement.classList.replace('bg-white', 'bg-[#CCD28C]');
                 } else {
                     buttonElement.classList.replace('bg-white', 'bg-white/60');
                 }
@@ -358,7 +358,7 @@
                 setTimeout(() => {
                     buttonElement.innerHTML = originalHtml;
                     if (type === 'note') {
-                        buttonElement.classList.replace('bg-[#FFE7AA]', 'bg-white');
+                        buttonElement.classList.replace('bg-[#CCD28C]', 'bg-white');
                     } else {
                         buttonElement.classList.replace('bg-white/60', 'bg-white');
                     }
